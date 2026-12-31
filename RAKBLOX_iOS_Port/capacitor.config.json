@@ -1,0 +1,9 @@
+{
+  "appId": "com.rakblox.game",
+  "appName": "RAKBLOX",
+  "webDir": "www",
+  "ios": {
+    "contentInset": "automatic",
+    "scrollEnabled": false
+  }
+}
